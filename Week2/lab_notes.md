@@ -44,9 +44,10 @@ Steps I followed:
 7. Took a snapshot of the clean install
 
 ## Issues I ran into
-- Had trouble authenticating with GitHub since it doesn't accept your GitHub password anymore for git operations — had to generate a Personal Access Token instead and use that as the password when pushing.
-- First Ubuntu login attempt failed with "Login incorrect" — retyped the password more carefully and it worked the second time.
+- Had trouble authenticating with my GitHub since it doesn't accept my GitHub password anymore for git operations, so I had to generate a Personal Access Token instead and use that as the password when pushing.
+- First Ubuntu login attempt failed with "Login incorrect", I retyped the password more carefully and it worked the second time.
 - Battery was low while downloading the ISOs so I had to plug in partway through.
+- VirtualBox's unattended installation wizard for Ubuntu did not expose a direct option to install OpenSSH during setup, so it was installed manually after first login using apt.
 
 ## Summary
-Both VMs are up and running with the specs required for this lab. Ubuntu has SSH enabled which will be useful for remote management in later labs.
+Both required virtual machines — Windows_Server and Ubuntu_Server — were successfully created, installed, and configured according to the specifications in the lab guide, with the noted substitution of newer available OS versions (Windows Server 2025 and Ubuntu 24.04.4 LTS in place of 2019/2022 and 22.04). Both VMs were verified to be operational: Windows Server was confirmed via a successful Server Manager login, and Ubuntu Server was confirmed via console login and a running OpenSSH service, which will support remote administration in upcoming labs. Clean-install snapshots were taken for both VMs to allow safe rollback in future exercises. All lab documentation and screenshots were committed and pushed to the class GitHub repository.
